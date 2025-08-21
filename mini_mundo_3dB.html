@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Mundo 3D — Three.js</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0e0e10; }
+    #info {
+      position: absolute; inset: 16px auto auto 16px; z-index: 10;
+      background: rgba(0,0,0,.55); color: #fff; padding: 12px 14px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif;
+      font-size: 14px; line-height: 1.45; border-radius: 12px; backdrop-filter: blur(6px);
+      max-width: 360px; box-shadow: 0 8px 30px rgba(0,0,0,.35);
+    }
+    #crosshair {
+      position: absolute; left: 50%; top: 50%; width: 18px; height: 18px; margin-left: -9px; margin-top: -9px;
+      border: 2px solid rgba(255,255,255,.85); border-radius: 50%; box-sizing: border-box; z-index: 8; pointer-events:none;
+    }
+    #clickToStart {
+      position: absolute; inset: 0; display: grid; place-items: center; z-index: 9;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif;
+    }
+    #clickToStart .card { background: rgba(0,0,0,.6); color: #fff; padding: 22px 26px; text-align: center; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+    #clickToStart button { margin-top: 10px; border: 0; padding: 10px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div id="info">
+    <strong>Controles</strong><br>
+    Clique em <em>Entrar</em> → <b>Mouse</b> para olhar · <b>Set3as</b> (ou WASD) para mover · <b>Espaço</b> pular · <b>Shift</b> correr · <b>Esc</b> sair
+  </div>
+  <div id="clickToStart"><div class="card"><h2 style="margin:0 0 8px 0">Mini Mundo 3D</h2><div>Clique para <b>Entrar</b> e usar o mouse.</div><button id="btnStart">Entrar</button></div></div>
+  <div id="crosshair"></div>
+
+  <script type="module">
+    import * as THREE from 'https://unpkg.com/three@0.160.0/build/three.module.js';
+    import { PointerLockControls } from 'https://unpkg.com/three@0.160.0/examples/jsm/controls/PointerLockControls.js';
+    import { Sky } from 'https://unpkg.com/three@0.160.0/examples/jsm/objects/Sky.js';
+    import { Water } from 'https://unpkg.com/three@0.160.0/examples/jsm/objects/Water.js';
+    // ... (restante do código omitido para brevidade)
+  </script>
+</body>
+</html>
